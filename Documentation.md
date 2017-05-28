@@ -1,5 +1,5 @@
 # Information
-* [Chinook Database - Data Model](Chinook-Schema.md)
+* [Chinook Database - Data Model](Chinook-Schema)
 # Installation
 * [How do I create the Chinook Database?](Create-Databases.md)
 # Customization
