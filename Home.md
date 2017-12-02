@@ -17,7 +17,7 @@ Chinook is a sample database available for SQL Server, Oracle, MySQL, etc. It ca
 * [SQL Server Compact](http://www.microsoft.com/sqlserver/2008/en/us/compact.aspx)
 * [SQLite](http://www.sqlite.org/)
 ## Data Model
-The Chinook data model represents a digital media store, including tables for artists, albums, media tracks, invoices and customers. You can see the Chinook data model [here](Chinook_Schema).
+The Chinook data model represents a digital media store, including tables for artists, albums, media tracks, invoices and customers. You can see the Chinook data model [here](Chinook-Schema).
 ## Sample Data
 * Media related data was created using real data from an iTunes Library. It is possible for you to use your own iTunes Library to generate the SQL scripts, see instructions [here](Building_Scripts). 
 * Customer and employee information was manually created using fictitious names, addresses that can be located on Google maps, and other well formatted data (phone, fax, email, etc.).
